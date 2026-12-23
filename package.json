@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-pocketbase",
-  "version": "2.40.26",
+  "version": "2.40.27",
   "description": "Interact with your PocketBase instance",
   "keywords": [
     "n8n-community-node-package"
