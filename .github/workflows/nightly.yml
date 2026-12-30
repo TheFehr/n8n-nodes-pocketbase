@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   nightly:
-    uses: TheFehr/n8n-node-tooling/.github/workflows/nightly-compat.yml@c9563c78f8a4023216c632e5ac7c6b2e82a32dd6 # v1.2.0
+    uses: TheFehr/n8n-node-tooling/.github/workflows/nightly-compat.yml@57af9d63d37f5ed7b87eb53b42cdaf2e6dfe99f7 # v1.3.0
     secrets:
       CLIENT_ID: ${{ secrets.CLIENT_ID }}
       APP_PRIVATE_KEY: ${{ secrets.APP_PRIVATE_KEY }}
